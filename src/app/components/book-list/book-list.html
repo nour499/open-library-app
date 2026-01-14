@@ -1,0 +1,11 @@
+<div class="book-list">
+  <div *ngFor="let book of booksList" class="book-card">
+    <a [routerLink]="['/book', getWorkId(book)]" class="book-link">
+      <img
+        *ngIf="getCoverId(book) as cid"
+        [src]="getCoverUrl(cid)"
+        alt="Couverture du livre" />
+      <h3>{{ book.title }}</h3>
+    </a>
+  </div>
+</div>

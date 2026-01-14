@@ -1,0 +1,7 @@
+<div class="book-details" *ngIf="book">
+  <h2>{{ book.title }}</h2>
+  <h3 *ngIf="book.subtitle">{{ book.subtitle }}</h3>
+  <p><strong>Première édition :</strong> {{ book.first_publish_year }}</p>
+  <p><strong>Description :</strong> {{ book.description?.value || book.description }}</p>
+</div>
+

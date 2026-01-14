@@ -1,0 +1,21 @@
+<div class="search-bar">
+  <div class="search-field">
+    <label for="title">Recherche par titre :</label>
+    <input
+      id="title"
+      type="text"
+      [(ngModel)]="titleQuery"
+      (ngModelChange)="onTitleChange($event)"
+      placeholder="Ex: The C Programming Language" />
+  </div>
+
+  <div class="search-field">
+    <label for="year">Recherche par année :</label>
+    <input
+      id="year"
+      type="number"
+      [(ngModel)]="yearQuery"
+      (ngModelChange)="onYearChange($event)"
+      placeholder="Ex: 1988" />
+  </div>
+</div>
